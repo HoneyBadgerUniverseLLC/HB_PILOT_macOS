@@ -1,12 +1,12 @@
 # HB PILOT for macOS
 
 <!-- hbu-portfolio-badges -->
-[![Apple build](https://github.com/James-HoneyBadger/HB_PILOT/actions/workflows/apple-build.yml/badge.svg?branch=main)](https://github.com/James-HoneyBadger/HB_PILOT/actions/workflows/apple-build.yml) [![License](https://img.shields.io/github/license/James-HoneyBadger/HB_PILOT)](https://github.com/James-HoneyBadger/HB_PILOT/blob/main/LICENSE)
+[![Apple build](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT_macOS/actions/workflows/apple-build.yml/badge.svg?branch=main)](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT_macOS/actions/workflows/apple-build.yml) [![License](https://img.shields.io/github/license/HoneyBadgerUniverseLLC/HB_PILOT_macOS)](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT_macOS/blob/main/LICENSE)
 <!-- /hbu-portfolio-badges -->
 
-[Project Wiki](https://github.com/James-HoneyBadger/HB_PILOT/wiki)
+[Project Wiki](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT_macOS/wiki)
 
-A personal project by James Temple, continuing his 1981 FREDDIE PILOT editor and interpreter exclusively on macOS.
+The macOS edition of HB PILOT, continuing James Temple's 1981 FREDDIE PILOT editor and interpreter and maintained in the Honey Badger Universe LLC GitHub portfolio.
 
 This repository is dedicated to the macOS app. The cross-platform and embedded implementations remain at [HB PILOT upstream](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT). The preserved engines are pinned in `UPSTREAM_REVISION`.
 
@@ -36,7 +36,7 @@ PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/briefcase build macOS
 ```
 
-Version 1.0.0 is in preparation for App Store review. Mac App Store distribution, archive visual qualification and full compatibility qualification are outstanding. The personal Apple edition is MIT-licensed, except photographs of original handwritten source listings (CC BY 4.0). Third-party dependencies retain their own licenses. See [NOTICE.md](NOTICE.md). A bundled dependency notice audit remains required before App Store distribution.
+Version 1.0.0 is in preparation for App Store review. Mac App Store distribution, archive visual qualification and full compatibility qualification are outstanding. The Apple edition is MIT-licensed, except photographs of original handwritten source listings (CC BY 4.0). Third-party dependencies retain their own licenses. See [NOTICE.md](NOTICE.md). A bundled dependency notice audit remains required before App Store distribution.
 
 ## Explore the language
 
@@ -76,4 +76,4 @@ Choose **Themes** or the selector at the bottom of the studio for HB Standard, C
 
 [App support](https://honeybadgeruniverse.com/apps/hb-pilot/support.html) · [Privacy policy](https://honeybadgeruniverse.com/apps/hb-pilot/privacy.html)
 
-The personal Apple edition is distributed under [MIT](LICENSE), with separate historical photograph and third-party terms documented in [NOTICE.md](NOTICE.md).
+The Apple edition is distributed under [MIT](LICENSE), with separate historical photograph and third-party terms documented in [NOTICE.md](NOTICE.md).
